@@ -1,0 +1,68 @@
+{
+"prefix": "08-alshahr-aljay",
+"slides": [
+{
+"bg": "photo",
+"img": "p-planner.jpg",
+"fade": "up",
+"css": ".wrap{justify-content:flex-end}",
+"html": "<div class='k'>تعرفين كل شي…</div><h1>وما تطبقين؟ <span class='bx'>المشكلة مو في المعلومة</span></h1>"
+},
+{
+"bg": "photo",
+"img": "p-bankapp.jpg",
+"fade": "down",
+"css": ".wrap{justify-content:flex-start;padding-top:40px}",
+"html": "<p class='b'>سمعتي عن الادخار، والاحتياط، والميزانية…</p><h2>وكل شهر تقولين: <span class='bx'>الشهر الجاي أرتب نفسي</span></h2>"
+},
+{
+"bg": "photo",
+"img": "p-notebook.jpg",
+"fade": "up",
+"css": ".wrap{justify-content:flex-end}",
+"html": "<div class='k'>ليش ما نطبق؟</div><h2>لأن القرار المالي <span class='bx'>يبدأ قبل البطاقة</span></h2><p>بفكرة، وشعور، ومعتقد. والمعلومة لحالها ما تغير الشعور.</p>"
+},
+{
+"bg": "photo",
+"img": "p-planner.jpg",
+"fade": "down",
+"css": ".wrap{justify-content:flex-start;padding-top:40px}",
+"html": "<div class='k'>السبب ١</div><h2>تبدين <span class='bx'>بخطة كبيرة</span></h2><p>ميزانية لكل ريال من أول يوم… وبعد أسبوعين تتعبين وتتركينها كلها.</p>"
+},
+{
+"bg": "photo",
+"img": "p-calendar.jpg",
+"fade": "up",
+"css": ".wrap{justify-content:flex-end}",
+"html": "<div class='k'>السبب ٢</div><h2>تنتظرين <span class='bx'>الوقت المناسب</span></h2><p>بعد الإجازة، بعد العيد، بعد الزيادة… والوقت المناسب ما يجي لحاله.</p>"
+},
+{
+"bg": "photo",
+"img": "p-notebook.jpg",
+"fade": "down",
+"css": ".wrap{justify-content:flex-start;padding-top:40px}",
+"html": "<div class='k'>السبب ٣</div><h2>أول غلطة <span class='bx'>توقفك كلها</span></h2><p>سحبتي من الاحتياط مرة؟ «خلاص أنا ما أنفع»… وترجعين للصفر.</p>"
+},
+{
+"bg": "photo",
+"img": "p-bankapp.jpg",
+"fade": "up",
+"css": ".wrap{justify-content:flex-end}",
+"html": "<div class='k'>طيب وش أسوي؟</div><h2>خطوة وحدة <span class='bx'>صغيرة وثابتة</span></h2><p>حوّلي مبلغ ثابت أول ما ينزل الراتب، تلقائي، حتى لو ٥٠٠ ريال. وبس. لا ميزانية ولا جداول الحين.</p>"
+},
+{
+"bg": "photo",
+"img": "p-calm.jpg",
+"fade": "down",
+"css": ".wrap{justify-content:flex-start;padding-top:40px}",
+"html": "<div class='k'>ولما تغلطين</div><h2>ارجعي <span class='bx'>بدون جلد ذات</span></h2><p>الغلطة مو نهاية الخطة، هي جزء منها. المهم ترجعين الشهر اللي بعده.</p>"
+},
+{
+"bg": "photo",
+"img": "p-calendar.jpg",
+"fade": "up",
+"css": ".wrap{justify-content:flex-end}",
+"html": "<h2>الشهر الجاي يبدأ <span class='bx'>من الراتب الجاي</span></h2><p>📌 احفظيه عشان تتذكرين الخطوة</p><p class='b'>↗ وأرسليه لصديقتك اللي كل شهر تقول «الشهر الجاي» 😄</p>"
+}
+]
+}

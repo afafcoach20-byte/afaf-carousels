@@ -1,0 +1,61 @@
+{
+ "prefix": "11-jawibini-ihtiyat",
+ "slides": [
+  {
+   "bg": "photo",
+   "img": "p-office.jpg",
+   "fade": "up",
+   "css": ".wrap{justify-content:flex-end} h2{font-size:84px;line-height:1.55}",
+   "html": "<div class='k'>جاوبيني بصراحة 🤔</div><h2>ليش وحدة راتبها ١٥ ألف<br>عندها احتياط…<br><span class='bx'>وأنتِ راتبك ٢٨ ألف</span><br><span class='bx'>وما عندك؟</span></h2>"
+  },
+  {
+   "bg": "photo",
+   "img": "p-bankapp.jpg",
+   "fade": "down",
+   "css": ".wrap{justify-content:flex-start;padding-top:40px}",
+   "html": "<p class='b'>مو لأنها أشطر منك، ولا لأنها حارمة نفسها.</p><h2>الفرق <span class='ul'>مو في الراتب</span>…<br>الفرق في <span class='bx'>٣ أشياء</span></h2><p>وغالبًا بتعرفين نفسك في وحدة منها 👈</p>"
+  },
+  {
+   "bg": "photo",
+   "img": "p-jars.jpg",
+   "fade": "up",
+   "css": ".wrap{justify-content:flex-end}",
+   "html": "<div class='k'>١) هي تدفع لأمانها أول</div><h2>وأنتِ تدّخرين <span class='bx'>«اللي يبقى»</span></h2><p>أول ما ينزل الراتب، يروح جزء لحساب الأمان قبل أي شي. أما «اللي يبقى»… <span class='mk'>غالبًا ما يبقى منه شي.</span></p>"
+  },
+  {
+   "bg": "photo",
+   "img": "p-planner.jpg",
+   "fade": "down",
+   "css": ".wrap{justify-content:flex-start;padding-top:40px}",
+   "html": "<div class='k'>٢) هي تعرف رقمها</div><h2>وأنتِ تعرفين <span class='ul'>راتبك</span> بس</h2><p>كم تحتاجين بالشهر عشان تعيشين براحة؟ هي تعرف الرقم بالريال، وعشان كذا تعرف وش يعني «أمان» عندها.</p><p class='b'>اللي ما له رقم… <span class='bx'>ما له نهاية</span></p>"
+  },
+  {
+   "bg": "photo",
+   "img": "p-bags.jpg",
+   "fade": "up",
+   "css": ".wrap{justify-content:flex-end}",
+   "html": "<div class='k'>٣) صرفك يمشي ورا مشاعرك</div><h2>يوم متعب = <span class='bx'>طلب</span><br>إنجاز = <span class='bx'>مكافأة</span></h2><p>مو غلط تدلعين نفسك 🤍 بس لما يصير لكل شعور فاتورة، <span class='mk'>الراتب الكبير يخلص بنفس سرعة الصغير.</span></p>"
+  },
+  {
+   "bg": "photo",
+   "img": "p-receipts.jpg",
+   "fade": "down",
+   "css": ".wrap{justify-content:flex-start;padding-top:20px;gap:24px} .tb{width:100%;border-collapse:collapse;font-size:38px;background:rgba(10,8,7,.55);border-radius:22px;overflow:hidden} .tb th{background:#B62929;color:#FBF4EA;padding:20px 16px;font-size:38px} .tb td{padding:22px 16px;border-top:1px solid rgba(248,239,227,.18);text-align:center} .tb td:first-child{text-align:right;color:rgba(248,239,227,.75)} .tb .z{color:#E05A5A;font-weight:700} .tb .g{color:#F8EFE3;font-weight:700} .note{font-size:27px;color:rgba(248,239,227,.6)}",
+   "html": "<div class='k'>نفس الراتب ٢٨ ألف… نتيجتين</div><table class='tb'><tr><th></th><th>تدفع لأمانها أول</th><th>تدّخر اللي يبقى</th></tr><tr><td>يوم الراتب</td><td class='g'>٣٠٠٠ للأمان</td><td>الكل في الحساب</td></tr><tr><td>آخر الشهر</td><td class='g'>٣٠٠٠ محفوظة</td><td class='z'>صفر تقريبًا</td></tr><tr><td>بعد سنة</td><td class='g'>٣٦ ألف</td><td class='z'>«وين راح؟»</td></tr></table><p class='b'>٣٦ ألف = <span class='bx'>أكثر من راتب شهر كامل</span> احتياط</p><div class='note'>مثال توضيحي بدون أي أرباح، والأرقام تختلف حسب وضعك</div>"
+  },
+  {
+   "bg": "photo",
+   "img": "p-calm.jpg",
+   "fade": "up",
+   "css": ".wrap{justify-content:flex-end}",
+   "html": "<div class='k'>بس فيه سبب رابع…</div><h2>هو اللي يخلي <span class='bx'>كل خطة تنهار</span><br>بعد شهرين</h2><p>وهو مو في الأرقام أصلًا، هو في علاقتك مع فلوسك من جوّا. <span class='mk'>وهذا ما ينشرح في بوست.</span></p>"
+  },
+  {
+   "bg": "photo",
+   "img": "p-office.jpg",
+   "fade": "down",
+   "css": ".wrap{justify-content:flex-start;padding-top:40px;align-items:center;text-align:center} .cta{font-size:62px;padding:30px 70px}",
+   "html": "<h2>تبين تعرفين <span class='ul'>السبب الرابع</span>؟</h2><div class='cta'>اكتبي «قروب» بالتعليقات</div><p>وأرسل لك رابط قروب قرورتش GrowRich، نتكلم فيه عن هالشي بهدوء، وتكونين أول من يعرف التفاصيل 🤍</p>"
+  }
+ ]
+}

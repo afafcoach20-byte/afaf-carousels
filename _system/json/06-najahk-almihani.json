@@ -1,0 +1,68 @@
+{
+"prefix": "06-najahk-almihani",
+"slides": [
+{
+"bg": "photo",
+"img": "p-office.jpg",
+"fade": "up",
+"css": ".wrap{justify-content:flex-end}",
+"html": "<div class='k'>سؤال صريح</div><h1>ناجحة في شغلك… <span class='bx'>بس لو وقف دخلك شهرين؟</span></h1><p class='b'>كم تقدرين تكملين بنفس حياتك؟</p>"
+},
+{
+"bg": "photo",
+"img": "p-career.jpg",
+"fade": "down",
+"css": ".wrap{justify-content:flex-start;padding-top:40px}",
+"html": "<p class='b'>الكل يقول عنك: ما شاء الله، ناجحة ومرتبة.</p><h2>بس فيه منطقة <span class='bx'>محد يعرف عنها</span></h2><p>فلوسك.</p>"
+},
+{
+"bg": "photo",
+"img": "p-meeting.jpg",
+"fade": "up",
+"css": ".wrap{justify-content:flex-end}",
+"html": "<div class='k'>التناقض اللي يوجع</div><h2>نجاحك المهني يكبر… <span class='bx'>ونجاحك المالي واقف</span></h2><p>ترقيات، ومسؤوليات، ودخل أعلى… والأمان نفسه ما تغير.</p>"
+},
+{
+"bg": "photo",
+"img": "p-desk.jpg",
+"fade": "down",
+"css": ".wrap{justify-content:flex-start;padding-top:40px}",
+"html": "<div class='k'>علامة ١</div><h2>ما عندك <span class='bx'>احتياط</span> يكفيك ٣ شهور</h2><p>وأي ظرف طارئ يعني بطاقة ائتمان أو سلفة.</p>"
+},
+{
+"bg": "photo",
+"img": "p-career.jpg",
+"fade": "up",
+"css": ".wrap{justify-content:flex-end}",
+"html": "<div class='k'>علامة ٢</div><h2>تعرفين راتبك بالريال… <span class='bx'>بس ما تعرفين وين يروح</span></h2><p>تعرفين أرقام شغلك كلها… إلا أرقامك.</p>"
+},
+{
+"bg": "photo",
+"img": "p-overwork.jpg",
+"fade": "down",
+"css": ".wrap{justify-content:flex-start;padding-top:40px}",
+"html": "<div class='k'>علامة ٣</div><h2>«الشهر الجاي أبدأ»… <span class='bx'>من سنين</span></h2><p>مو لأنك ما تعرفين، لأن ما فيه نظام يمشي معك.</p>"
+},
+{
+"bg": "photo",
+"img": "p-overwork.jpg",
+"fade": "up",
+"css": ".wrap{justify-content:flex-end}",
+"html": "<div class='k'>علامة ٤</div><h2>تشتغلين لأنك <span class='bx'>ما تقدرين توقفين</span></h2><p>مو لأنك تبين. وهنا الفرق بين الدخل… والحرية.</p>"
+},
+{
+"bg": "photo",
+"img": "p-meeting.jpg",
+"fade": "down",
+"css": ".wrap{justify-content:flex-start;padding-top:40px}",
+"html": "<div class='k'>والسبب؟</div><h2>تعلمتي تكسبين… <span class='bx'>بس محد علمك تبنين</span></h2><p>وهذي مهارة تنبني، مثل ما بنيتي نجاحك في شغلك بالضبط.</p>"
+},
+{
+"bg": "photo",
+"img": "p-office.jpg",
+"fade": "up",
+"css": ".wrap{justify-content:flex-end}",
+"html": "<h2>وهذا اللي نشتغل عليه في <span class='bx'>قرورتش GrowRich</span></h2><p>نجاحك المالي يوازي نجاحك المهني، من الداخل للخارج.</p><p class='b'>اكتبي كلمة</p><div class='cta' style='align-self:flex-start'>قرورتش</div><p>في التعليقات 👇 وأرسل لك التفاصيل 🤍</p>"
+}
+]
+}

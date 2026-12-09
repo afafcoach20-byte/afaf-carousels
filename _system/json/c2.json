@@ -1,0 +1,68 @@
+{
+"prefix": "02-astahel",
+"slides": [
+{
+"bg": "photo",
+"img": "p-bags.jpg",
+"fade": "up",
+"css": ".wrap{justify-content:flex-end;padding-bottom:40px}",
+"html": "<div class='k'>٥ جمل نقولها قبل الشراء</div><h1>«أستاهل»<br><span class='bx'>مو قرار مالي</span></h1><p class='b'>هي شعور… وتعالي أقولك وش يقصد</p><div class='rule'></div>"
+},
+{
+"bg": "photo",
+"img": "p-phone.jpg",
+"fade": "up",
+"css": ".wrap{justify-content:flex-end}",
+"html": "<p class='b'>يوم طويل، طلبات، اجتماعات…</p><h2>وآخر الليل تفتحين التطبيق وتقولين: <span class='bx'>«أستاهل»</span></h2><div class='rule'></div><p>وصدقيني تستاهلين 🤍 بس خلينا نفهم وش اللي تبينه فعلًا.</p>"
+},
+{
+"bg": "photo",
+"img": "p-gift.jpg",
+"fade": "down",
+"css": ".wrap{justify-content:flex-start;padding-top:40px}",
+"html": "<div class='k' style='font-size:120px;line-height:1;color:#D33A3A'>١</div><h2>«أستاهل»</h2><p class='b'>غالبًا تقصدين: <span class='bx'>تعبت وأبي أحد يقدّر تعبي</span></p><div class='rule'></div><p>اسألي نفسك: اللي بشتريه بيعطيني هالتقدير؟ ولا راحة ساعتين؟</p>"
+},
+{
+"bg": "photo",
+"img": "p-wardrobe.jpg",
+"fade": "up",
+"css": ".wrap{justify-content:flex-end}",
+"html": "<div class='k' style='font-size:120px;line-height:1;color:#D33A3A'>٢</div><h2>«مرة وحدة بس»</h2><p class='b'>غالبًا تقصدين: <span class='bx'>أبي أكسر الروتين</span></p><div class='rule'></div><p>طيب… كم «مرة وحدة» صارت هالشهر؟ 😅</p>"
+},
+{
+"bg": "photo",
+"img": "p-seawalk.jpg",
+"fade": "down",
+"css": ".wrap{justify-content:flex-start;padding-top:40px}",
+"html": "<div class='k' style='font-size:120px;line-height:1;color:#D33A3A'>٣</div><h2>«كنت مضغوطة وأبي أغير جو»</h2><p class='b'>غالبًا تقصدين: <span class='bx'>أبي أهدأ</span></p><div class='rule'></div><p>والهدوء أحيانًا مشوار على البحر… مو سلة مشتريات.</p>"
+},
+{
+"bg": "photo",
+"img": "p-card.jpg",
+"fade": "up",
+"css": ".wrap{justify-content:flex-end}",
+"html": "<div class='k' style='font-size:120px;line-height:1;color:#D33A3A'>٤</div><h2>«الحياة قصيرة»</h2><p class='b'>غالبًا تقصدين: <span class='bx'>خايفة يفوتني شي</span></p><div class='rule'></div><p>صح الحياة قصيرة… بس بكرة جزء منها بعد 🤍</p>"
+},
+{
+"bg": "photo",
+"img": "p-bags.jpg",
+"fade": "down",
+"css": ".wrap{justify-content:flex-start;padding-top:40px}",
+"html": "<div class='k' style='font-size:120px;line-height:1;color:#D33A3A'>٥</div><h2>«الحمد لله أقدر»</h2><p class='b'>غالبًا تقصدين: <span class='bx'>أبي أحس إن تعبي له قيمة</span></p><div class='rule'></div><p>والقدرة نعمة… وبركتها إنها تبني لك، مو بس تمر عليك.</p>"
+},
+{
+"bg": "photo",
+"img": "p-card.jpg",
+"fade": "up",
+"css": ".wrap{justify-content:flex-end}",
+"html": "<div class='k'>قبل ما تضغطين «ادفع»</div><h2>اسألي نفسك سؤال واحد:<br><span class='bx'>وش أحس فيه الحين؟</span></h2><div class='rule'></div><p>إذا الجواب تعب أو ضيق أو ملل… لبّي الشعور أول، وبعدها قرري.</p>"
+},
+{
+"bg": "photo",
+"img": "p-gift.jpg",
+"fade": "down",
+"css": ".wrap{justify-content:flex-start;padding-top:40px}",
+"html": "<p class='b'>مو كل شراء وراه مشكلة، ولا كل دلع لازم تحققين معه.</p><h2>بس لما تعرفين الشعور…<br><span class='bx'>يصير القرار قرارك أنتِ</span></h2><div class='rule'></div><p>📌 احفظيه لين تحتاجينه<br>↗ وأرسليه لصديقتك اللي تقول «أستاهل» كل أسبوع 😄</p>"
+}
+]
+}

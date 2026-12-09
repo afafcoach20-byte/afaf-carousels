@@ -1,0 +1,68 @@
+{
+"prefix": "10-istamti3i-bidun-ta2nib",
+"slides": [
+{
+"bg": "photo",
+"img": "p-travel.jpg",
+"fade": "up",
+"css": ".wrap{justify-content:flex-end}",
+"html": "<div class='k'>سؤال</div><h1>تسافرين وتستانسين… <span class='bx'>وبعدها يجيك الذنب؟</span></h1><p class='b'>مو لازم. خليني أقولك ليش يصير</p>"
+},
+{
+"bg": "photo",
+"img": "p-passport.jpg",
+"fade": "down",
+"css": ".wrap{justify-content:flex-start;padding-top:40px}",
+"html": "<p class='b'>ترجعين من السفرة، تفتحين تطبيق البنك…</p><h2><span class='bx'>ليش صرفت كذا؟</span></h2><p>وتروح فرحة السفرة كلها.</p>"
+},
+{
+"bg": "photo",
+"img": "p-plane.jpg",
+"fade": "up",
+"css": ".wrap{justify-content:flex-end}",
+"html": "<div class='k'>السبب الحقيقي</div><h2>الذنب مو من الصرف… <span class='bx'>الذنب لأنه ما كان مخطط</span></h2><p>لما تصرفين من فلوس ما تدرين هي لأي شي، عقلك يحس إنك أخذتي من أمانك.</p>"
+},
+{
+"bg": "photo",
+"img": "p-passport.jpg",
+"fade": "down",
+"css": ".wrap{justify-content:flex-start;padding-top:40px}",
+"html": "<div class='k'>الحل</div><h2>خلي الاستمتاع <span class='bx'>جزء من الخطة</span></h2><p>حددي مبلغ للسفر والدلع من أول الشهر… وصرفه يصير قرار، مو هروب.</p>"
+},
+{
+"bg": "photo",
+"img": "p-breakfast.jpg",
+"fade": "up",
+"css": ".wrap{justify-content:flex-end}",
+"html": "<div class='k'>السؤال اللي يفرق</div><h2>مو: كم صرفت؟ <span class='bx'>بل: من وين صرفت؟</span></h2><p>من جزء الاستمتاع؟ استانسي بكل قلبك. من جزء أمانك؟ هنا نوقف ونراجع.</p>"
+},
+{
+"bg": "photo",
+"img": "p-seawalk.jpg",
+"fade": "down",
+"css": ".wrap{justify-content:flex-start;padding-top:40px}",
+"html": "<div class='k'>انتبهي</div><h2>الاستمتاع <span class='bx'>مو إسراف</span></h2><p class='b'>«إن الله يحب أن يُرى أثرُ نعمته على عبده»</p><p style='font-size:32px'>رواه الترمذي</p><p>والإسراف شي ثاني: صرف بلا وعي ولا حدود.</p>"
+},
+{
+"bg": "photo",
+"img": "p-travel.jpg",
+"fade": "down",
+"css": ".wrap{justify-content:flex-start;padding-top:40px}",
+"html": "<div class='k'>الثراء الحقيقي</div><h2>تعيشين اللحظة… <span class='bx'>وتبنين اللحظات الجاية</span></h2><p>لا تحرمين نفسك عشان بكرة، ولا تعيشين يومك على حساب بكرة.</p>"
+},
+{
+"bg": "photo",
+"img": "p-breakfast.jpg",
+"fade": "up",
+"css": ".wrap{justify-content:flex-end}",
+"html": "<div class='k'>جربيها هالشهر</div><h2>سمّي جزء <span class='bx'>للاستمتاع</span></h2><p>واصرفيه كله بدون ما تحاسبين نفسك. وقولي لي وش حسيتي 🤍</p>"
+},
+{
+"bg": "photo",
+"img": "p-plane.jpg",
+"fade": "up",
+"css": ".wrap{justify-content:flex-end}",
+"html": "<h2>تستاهلين حياة حلوة… <span class='bx'>وأمان يحميها</span></h2><div class='cta' style='align-self:flex-start'>تابعيني 🤍</div><p>عشان نبني الاثنين سوا</p>"
+}
+]
+}

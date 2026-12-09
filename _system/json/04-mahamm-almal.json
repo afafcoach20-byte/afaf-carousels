@@ -1,0 +1,68 @@
+{
+"prefix": "04-mahamm-almal",
+"slides": [
+{
+"bg": "photo",
+"img": "p-receipts.jpg",
+"fade": "up",
+"css": ".wrap{justify-content:flex-end}",
+"html": "<div class='k'>راتبك ينزل… ويختفي؟</div><h1>راتبك <span class='bx'>ما عنده وظيفة</span></h1><p class='b'>عشان كذا يختفي. خليني أعطيك ٣ مهام تغير اللعبة</p>"
+},
+{
+"bg": "photo",
+"img": "p-env.jpg",
+"fade": "down",
+"css": ".wrap{justify-content:flex-start;padding-top:40px}",
+"html": "<p class='b'>تخيلي موظفة بدون مهام واضحة…</p><h2>بتسوي أي شي يطلبونه منها، <span class='bx'>وتتعب وما تنجز</span></h2><p>وفلوسك نفس الشي بالضبط.</p>"
+},
+{
+"bg": "photo",
+"img": "p-joyenv.jpg",
+"fade": "up",
+"css": ".wrap{justify-content:flex-end}",
+"html": "<div class='k'>المهمة الأولى</div><h2>جزء <span class='bx'>يسعدك اليوم</span></h2><p>مبلغ لك أنتِ: قهوتك، سفرتك، هديتك… تصرفينه بدون ذنب، لأنه مخطط له.</p>"
+},
+{
+"bg": "photo",
+"img": "p-jars.jpg",
+"fade": "down",
+"css": ".wrap{justify-content:flex-start;padding-top:40px}",
+"html": "<div class='k'>المهمة الثانية</div><h2>جزء <span class='bx'>يبني أمانك</span></h2><p>احتياط يبقى لأي ظرف يجي عشان ما يهزك. ويروح مكانه أول ما ينزل الراتب، مو من اللي يتبقى آخر الشهر.</p>"
+},
+{
+"bg": "photo",
+"img": "p-plant.jpg",
+"fade": "up",
+"css": ".wrap{justify-content:flex-end}",
+"html": "<div class='k'>المهمة الثالثة</div><h2>جزء <span class='bx'>يكبر لمستقبلك</span></h2><p>مبلغ ثابت كل شهر، حتى لو صغير. هذا اللي يعطيك خيارات بعدين.</p>"
+},
+{
+"bg": "photo",
+"img": "p-receipts.jpg",
+"fade": "down",
+"css": ".wrap{justify-content:flex-start;padding-top:40px}",
+"html": "<div class='k'>والترتيب مهم</div><h2>أمانك ومستقبلك <span class='bx'>أول</span>… وبعدها استمتعي براحة</h2><p>لأن اللي «يتبقى» آخر الشهر… غالبًا ما يتبقى.</p>"
+},
+{
+"bg": "photo",
+"img": "p-jars.jpg",
+"fade": "up",
+"css": ".wrap{justify-content:flex-end}",
+"html": "<div class='k'>كم النسبة؟</div><h2>ابدئي <span class='bx'>بأي نسبة</span> تقدرين تلتزمين فيها</h2><p>١٠٪ ثابتة أحسن من ٣٠٪ تبدينها وتوقفين. المهم إن المهمة موجودة، والرقم يكبر معك.</p>"
+},
+{
+"bg": "photo",
+"img": "p-env.jpg",
+"fade": "down",
+"css": ".wrap{justify-content:flex-start;padding-top:40px}",
+"html": "<div class='k'>ولما تعطين فلوسك مهام</div><h2>تصرفين وأنتِ <span class='bx'>مطمئنة</span></h2><p>أمانك محفوظ، ومستقبلك ماشي، والاستمتاع صار جزء من الخطة مو هروب منها. والبركة تحل في مال له نية وتدبير 🤍</p>"
+},
+{
+"bg": "photo",
+"img": "p-plant.jpg",
+"fade": "up",
+"css": ".wrap{justify-content:flex-end}",
+"html": "<h2>وكل مهمة لها <span class='bx'>تفاصيل</span></h2><p class='b'>وبشرحها وحدة وحدة في البوستات الجاية</p><div class='cta' style='align-self:flex-start'>تابعيني 🤍</div><p>عشان ما يفوتك شي</p>"
+}
+]
+}
